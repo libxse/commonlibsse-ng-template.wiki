@@ -1,6 +1,5 @@
 This template further simplifies the creation of plugins by integrating with XMake.
 
-# What does **x** do?
 ## `xmake.lua`
 This file is what XMake looks for and executes when run in the project folder. In this template it defines the project, the default settings, required dependencies, and the target for our SKSE plugin. For more details on the XMake API you can refer to the [xmake.io](https://xmake.io) website.
 
