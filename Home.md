@@ -1,4 +1,5 @@
-Welcome to the commonlibsse-ng template documentation. See the sidebar for topics related to development.
+# Documentation
+- [Configuration](./Configuration.md)
 
 # Links
 - [XMake](https://xmake.io): A simple, fast, and lightweight cross-platform build utility based on Lua.
