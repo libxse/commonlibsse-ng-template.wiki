@@ -5,43 +5,31 @@ This file is what XMake looks for and executes when run in the project folder. I
 
 Here are things you should be concerned with:
 ```lua
-set_project("template-commonlibsse-ng")
+set_project("commonlibsse-ng-template")
 ```
 - This sets the project scope and name, and is displayed in the resulting `.dll`'s file details tab.
 
 ```lua
-set_license("MIT")
+set_version("0.0.0")
 ```
-- This sets the default project license, and is displayed in the resulting `.dll`'s file details tab. This can be overriden on a target-by-target basis.
+- This sets the default project version, and is displayed in the resulting `.dll`'s file details tab. This can be overriden on a target-by-target basis.
 
 ```lua
-set_languages("c++20")
+set_languages("c++23")
 ```
 - This sets the default project languages. This can be overriden on a target-by-target basis.
 
 ```lua
-add_requires("commonlibsse-ng", { configs = { skyrim_vr = false }})
-```
-- This adds a dependency requirement for `commonlibsse-ng` and optionally disables support for Skyrim VR. Various options can be set as seen above:
-
-    |     Option     |  Type   |              Description             | Default |
-    |     :---:      |  :---:  |                 :---:                |  :---:  |
-    |   skyrim_se    |  bool   | Enable runtime support for Skyrim SE |  true   |
-    |   skyrim_ae    |  bool   | Enable runtime support for Skyrim AE |  true   |
-    |   skyrim_vr    |  bool   | Enable runtime support for Skyrim VR |  true   |
-    |   skse_xbyak   |  bool   | Enable trampoline support for Xbyak  |  false  |
-
-```lua
-target("template-plugin")
+target("commonlibsse-ng-template")
 ```
 - The target specifies the scope of the program to compile, in this case a shared library for use with skse. The name corresponds to the name of the file that will be generated (`template-plugin.dll`).
 
 ```lua
-target("template-plugin")
+target("commonlibsse-ng-template")
 ...
-    add_rules("@commonlibsse-ng/plugin", {
-        name = "template-plugin",
-        author = "Qudix",
+    add_rules("commonlibsse-ng.plugin", {
+        name = "commonlibsse-ng-template",
+        author = "qudix",
         description = "SKSE64 plugin template using CommonLibSSE-NG"
     })
 ```
